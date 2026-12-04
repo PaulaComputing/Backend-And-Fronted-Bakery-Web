@@ -1,24 +1,82 @@
-# Pastelería Mil Sabores - Plataforma E-Commerce Fullstack
+VERSION EN ESPAÑOL:
+# Pastelería Mil Sabores - Plataforma E-Commerce  (React + Java Backend)
 
-Aplicación web  para la gestión y venta en línea de productos de pastelería, desarrollada como proyecto integral para la asignatura **Desarrollo Fullstack II (DSY1104 - Instituto Profesional Duoc UC)**. 
-
-El sistema integra una aplicación SPA en **React + Vite** con una API RESTful segura en **Spring Boot**, persistencia relacional en **MySQL** y autenticación basada en **JWT (JSON Web Tokens)** con control de acceso basado en roles (RBAC).
+Aplicación web completa compuesta por un **Frontend** desarrollado en **React** y un **Backend** en **Java**, comunicados a través de una **API REST** y conectados a una base de datos local gestionada mediante **XAMPP**.
 
 ---
 
-## Estructura del Repositorio
+##  Requisitos Previos
 
-El repositorio está organizado con dos módulos independientes:
+* **XAMPP** (con soporte para Apache, Tomcat y MySQL).
+* **Java JDK** y un IDE compatible (IntelliJ IDEA, Eclipse, VS Code, etc.) para ejecutar el backend.
+* **Node.js** y **npm** instalados para ejecutar el frontend.
 
-```text
-Bakend-Bakery-Web-/
-├── backend/                 # API RESTful en Java 21 + Spring Boot
-│   ├── src/main/java/       # Controladores, Servicios, Repositorios, Entidades y Seguridad JWT
-│   ├── src/main/resources/  # Configuración de base de datos y propiedades
-│   └── pom.xml              # Dependencias Maven
-└── frontend/                # Aplicación cliente en React + Vite
-    ├── src/componentes/     # Componentes reutilizables (Layout, TarjetaProducto, etc.)
-    ├── src/contexto/        # Gestión de estado global y persistencia de sesión (Tienda.jsx)
-    ├── src/paginas/         # Vistas públicas, carrito de compras y panel administrativo
-    ├── src/servicios/       # Cliente HTTP centralizado (api.js)
-    └── package.json         # Dependencias y scripts de Vite
+---
+
+## Guía de Ejecución Local
+
+Para levantar correctamente el proyecto y conectar ambos servicios, sigue estos pasos en orden:
+
+### 1. Iniciar Servicios en XAMPP
+1. Abre el panel de control de **XAMPP**.
+2. Haz clic en **Start** en los siguientes módulos:
+   * **Apache**
+   * **Tomcat**
+   * **MySQL**
+
+### 2. Ejecutar el Backend (Java)
+1. Abre la carpeta del proyecto **Backend** en tu editor de código.
+2. Busca y ejecuta el archivo principal **`BackendApplication.java`**.
+3. Espera a que el servidor inicie correctamente para que la API quede disponible.
+
+### 3. Ejecutar el Frontend (React)
+1. Abre una terminal y dirígete a la carpeta del proyecto **Frontend**:
+   ```bash
+   cd frontend
+
+2. Instala y ejecuta con los siguientes comandos:
+   npm install
+   npm run dev
+
+3. La terminal mostrará el enlace de acceso local (por ejemplo, http://localhost:5173 o http://localhost:3000). Ábrelo en tu navegador para interactuar con la página web conectada a la API.
+
+
+ENGLISH VERSION
+**Full Stack Web Platform (React + Java Backend)**
+Complete web application built with a React Frontend and a Java Backend, communicating through a REST API and connected to a local database managed via XAMPP.
+
+Prerequisites
+-XAMPP (with Apache, Tomcat, and MySQL support).
+-Java JDK and a compatible IDE (IntelliJ IDEA, Eclipse, VS Code, etc.) to run the backend.
+-Node.js and npm installed to run the frontend.
+
+Local Setup & Execution Guide
+To properly launch the project and connect both services, follow these steps in order:
+
+1. Start Services in XAMPP
+Open the XAMPP Control Panel.
+
+Click Start on the following modules:
+
+Apache
+
+Tomcat
+
+MySQL
+
+2. Run the Backend (Java)
+Open the Backend project folder in your code editor.
+
+Locate and run the main file BackendApplication.java.
+
+Wait for the server to start up so the API endpoints become active.
+
+3.Run the Frontend (React)
+Open a terminal and navigate to the Frontend project folder:
+
+cd frontend
+npm install
+npm run dev
+
+
+4. The terminal will display the local URL (e.g., http://localhost:5173 or http://localhost:3000). Open it in your browser to access the web application connected to the API.
