@@ -32,11 +32,11 @@ Para levantar correctamente el proyecto y conectar ambos servicios, sigue estos 
 ### 3. Ejecutar el Frontend (React)
 1. Abre una terminal y dirígete a la carpeta del proyecto **Frontend**:
 
-   >>cd frontend
+   cd frontend
 
 2. Instala y ejecuta con los siguientes comandos:
-   >>npm install
-   >>npm run dev
+   npm install
+   npm run dev
 
 3. La terminal mostrará el enlace de acceso local (por ejemplo, http://localhost:5173 o http://localhost:3000). Ábrelo en tu navegador para interactuar con la página web conectada a la API.
 
@@ -74,9 +74,9 @@ Wait for the server to start up so the API endpoints become active.
 3.Run the Frontend (React)
 Open a terminal and navigate to the Frontend project folder:
 
->>cd frontend
->>npm install
->>npm run dev
+cd frontend
+npm install
+npm run dev
 
 
 4. The terminal will display the local URL (e.g., http://localhost:5173 or http://localhost:3000). Open it in your browser to access the web application connected to the API.
